@@ -28,7 +28,7 @@ const STORAGE_KEYS = {
   skipped: "craveloop_skipped_v1",
   recent: "craveloop_recent_v1",
   searches: "craveloop_searches_v1",
-  profile: "craveloop_profile_v1",
+  profile: "craveloop_profile_v2",
   conversations: "craveloop_chats_v1",
   groupOrder: "craveloop_group_v1",
   orders: "craveloop_orders_v1",
@@ -49,8 +49,8 @@ const DEFAULT_RECENT = [
 const DEFAULT_SEARCHES = ["Cheese Burst", "Biryani", "Brownie"];
 
 const DEFAULT_PROFILE: UserProfile = {
-  name: "Sam Verma",
-  handle: "@sam.craves",
+  name: "New User",
+  handle: "@newuser.craves",
   location: "Indiranagar, Bengaluru",
   bio: "Late-night truffle pizza enthusiast & weekend biryani explorer.",
   dietaryTags: ["Cheese Lover", "Street Food", "Sweet Tooth"],
