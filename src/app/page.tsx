@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { ThreeDHero } from "@/components/ThreeDHero";
 import { LandingInteractiveDemo } from "@/components/LandingInteractiveDemo";
+import { TeamSection } from "@/components/TeamSection";
 import { DISHES } from "@/data/dishes";
 import { useApp } from "@/context/AppContext";
 import { useCart } from "@/context/CartContext";
@@ -359,6 +360,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* TEAM SECTION */}
+      <TeamSection />
     </div>
   );
 }
