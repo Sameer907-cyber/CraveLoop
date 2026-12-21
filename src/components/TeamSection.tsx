@@ -42,7 +42,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     isLeader: false,
     bio: "Turning the idea into an experience through collaboration and creative execution.",
     image: "/images/team/kumar-jitin.jpg",
-    objectPosition: "50% 15%",
+    objectPosition: "48% 22%",
     glowAccent: "from-[#FFB800]/25 via-[#FF5200]/15 to-transparent",
   },
 ];
